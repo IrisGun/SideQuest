@@ -29,7 +29,7 @@ Let's sprinkle some random "side quest" every day to break routines and add spic
 
 ### Requirements
 
-- Python 3.10+
+- Python 3.14
 - Node.js 18+
 - `uv`
 
@@ -60,12 +60,6 @@ cd frontend
 npm install
 
 npm run dev
-```
-
-### Docker (if you fancy)
-
-```bash
-docker-compose up
 ```
 
 ### Option 3: Docker (if you fancy)
