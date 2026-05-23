@@ -1,0 +1,450 @@
+[
+  {
+    "id": 1,
+    "title": "NPC Energy",
+    "description": "Go somewhere without using your phone for 30 minutes.",
+    "difficulty": "easy",
+    "xp": 10,
+    "category": "mindfulness"
+  },
+  {
+    "id": 2,
+    "title": "Main Character Walk",
+    "description": "Walk while listening to cinematic music.",
+    "difficulty": "easy",
+    "xp": 5,
+    "category": "cozy"
+  },
+  {
+    "id": 3,
+    "title": "Buy a Drink You've Never Tried",
+    "description": "Visit a café or shop and order something you've never had before.",
+    "difficulty": "easy",
+    "xp": 8,
+    "category": "social"
+  },
+  {
+    "id": 4,
+    "title": "Take a Different Route Home",
+    "description": "Change your usual path and explore a new street.",
+    "difficulty": "easy",
+    "xp": 5,
+    "category": "creative"
+  },
+  {
+    "id": 5,
+    "title": "Sincere Compliment Challenge",
+    "description": "Give someone a genuine, specific compliment today.",
+    "difficulty": "easy",
+    "xp": 12,
+    "category": "social"
+  },
+  {
+    "id": 6,
+    "title": "Café Solo Session",
+    "description": "Sit in a café alone for 20 minutes with no phone.",
+    "difficulty": "medium",
+    "xp": 15,
+    "category": "mindfulness"
+  },
+  {
+    "id": 7,
+    "title": "Movie Montage Day",
+    "description": "Pretend today is a movie montage day and act accordingly.",
+    "difficulty": "medium",
+    "xp": 20,
+    "category": "chaotic"
+  },
+  {
+    "id": 8,
+    "title": "Talk to a Stranger",
+    "description": "Have a genuine conversation with someone new.",
+    "difficulty": "medium",
+    "xp": 25,
+    "category": "social"
+  },
+  {
+    "id": 9,
+    "title": "Create Something Random",
+    "description": "Make anything creative without planning (art, music, writing).",
+    "difficulty": "medium",
+    "xp": 20,
+    "category": "creative"
+  },
+  {
+    "id": 10,
+    "title": "Mystery Meal",
+    "description": "Close your eyes and let someone pick a random item for you to eat.",
+    "difficulty": "hard",
+    "xp": 30,
+    "category": "chaotic"
+  },
+  {
+    "id": 11,
+    "title": "10K Steps",
+    "description": "Walk 10,000 steps today.",
+    "difficulty": "medium",
+    "xp": 18,
+    "category": "fitness"
+  },
+  {
+    "id": 12,
+    "title": "Follow Your Gut",
+    "description": "When you have two options, flip a mental coin and follow it.",
+    "difficulty": "hard",
+    "xp": 25,
+    "category": "mystery"
+  }
+  {
+    "id": 13,
+    "title": "Rainy Day NPC",
+    "description": "Go outside briefly even if the weather is bad and romanticize it.",
+    "difficulty": "easy",
+    "xp": 8,
+    "category": "cozy"
+  },
+  {
+    "id": 14,
+    "title": "Tiny Detour",
+    "description": "Enter one shop or alley you've always ignored before.",
+    "difficulty": "easy",
+    "xp": 7,
+    "category": "mystery"
+  },
+  {
+    "id": 15,
+    "title": "No Autopilot",
+    "description": "Do one routine activity unusually slowly and intentionally.",
+    "difficulty": "easy",
+    "xp": 10,
+    "category": "mindfulness"
+  },
+  {
+    "id": 16,
+    "title": "Soundtrack Scene",
+    "description": "Play music that matches your surroundings perfectly.",
+    "difficulty": "easy",
+    "xp": 6,
+    "category": "cozy"
+  },
+  {
+    "id": 17,
+    "title": "The Old Bookstore Quest",
+    "description": "Visit a bookstore and open a random book to a random page.",
+    "difficulty": "easy",
+    "xp": 12,
+    "category": "mystery"
+  },
+  {
+    "id": 18,
+    "title": "Convenience Store Roulette",
+    "description": "Buy the weirdest snack or drink you can find.",
+    "difficulty": "easy",
+    "xp": 9,
+    "category": "chaotic"
+  },
+  {
+    "id": 19,
+    "title": "Accidental Photographer",
+    "description": "Take 5 photos of ordinary things as if you're documenting a movie.",
+    "difficulty": "easy",
+    "xp": 10,
+    "category": "creative"
+  },
+  {
+    "id": 20,
+    "title": "Silent Commute",
+    "description": "Travel somewhere without music, podcasts, or scrolling.",
+    "difficulty": "medium",
+    "xp": 15,
+    "category": "mindfulness"
+  },
+  {
+    "id": 21,
+    "title": "One More Station",
+    "description": "Get off one station later or earlier and wander around briefly.",
+    "difficulty": "medium",
+    "xp": 16,
+    "category": "mystery"
+  },
+  {
+    "id": 22,
+    "title": "Write a Fake Memory",
+    "description": "Write a short memory that never actually happened.",
+    "difficulty": "medium",
+    "xp": 18,
+    "category": "creative"
+  },
+  {
+    "id": 23,
+    "title": "Midnight Protagonist",
+    "description": "Take a short walk late at night and observe the city quietly.",
+    "difficulty": "medium",
+    "xp": 20,
+    "category": "cozy"
+  },
+  {
+    "id": 24,
+    "title": "Three Minute Courage",
+    "description": "Do one thing you've been awkwardly avoiding.",
+    "difficulty": "medium",
+    "xp": 22,
+    "category": "social"
+  },
+  {
+    "id": 25,
+    "title": "Background Character Watch",
+    "description": "Sit somewhere public and invent stories about strangers passing by.",
+    "difficulty": "easy",
+    "xp": 7,
+    "category": "creative"
+  },
+  {
+    "id": 26,
+    "title": "Tiny Offering",
+    "description": "Leave a small anonymous kindness for someone.",
+    "difficulty": "medium",
+    "xp": 18,
+    "category": "social"
+  },
+  {
+    "id": 27,
+    "title": "Analog Hour",
+    "description": "Spend one hour doing something entirely offline.",
+    "difficulty": "medium",
+    "xp": 15,
+    "category": "mindfulness"
+  },
+  {
+    "id": 28,
+    "title": "Suspiciously Peaceful Morning",
+    "description": "Wake up slightly earlier and go outside before the city fully wakes up.",
+    "difficulty": "medium",
+    "xp": 20,
+    "category": "cozy"
+  },
+  {
+    "id": 29,
+    "title": "Reverse Recommendation",
+    "description": "Ask someone to recommend you something completely random.",
+    "difficulty": "medium",
+    "xp": 16,
+    "category": "social"
+  },
+  {
+    "id": 30,
+    "title": "Micro Adventure",
+    "description": "Travel somewhere nearby with zero planning.",
+    "difficulty": "hard",
+    "xp": 30,
+    "category": "chaotic"
+  },
+  {
+    "id": 31,
+    "title": "Wear the Outfit",
+    "description": "Wear something you've been saving for a special occasion.",
+    "difficulty": "easy",
+    "xp": 10,
+    "category": "cozy"
+  },
+  {
+    "id": 32,
+    "title": "Ghost Message",
+    "description": "Send someone a message saying you randomly thought about them today.",
+    "difficulty": "medium",
+    "xp": 18,
+    "category": "social"
+  },
+  {
+    "id": 33,
+    "title": "Museum Brain",
+    "description": "Spend 15 minutes examining ordinary objects like museum artifacts.",
+    "difficulty": "easy",
+    "xp": 9,
+    "category": "creative"
+  },
+  {
+    "id": 34,
+    "title": "Choose the Unknown",
+    "description": "If a menu has something unfamiliar, order it.",
+    "difficulty": "easy",
+    "xp": 8,
+    "category": "mystery"
+  },
+  {
+    "id": 35,
+    "title": "One Song Loop",
+    "description": "Replay one song until it emotionally alters your atmosphere.",
+    "difficulty": "easy",
+    "xp": 6,
+    "category": "chaotic"
+  },
+  {
+    "id": 36,
+    "title": "Quest Accepted",
+    "description": "Say yes to one harmless spontaneous opportunity today.",
+    "difficulty": "hard",
+    "xp": 28,
+    "category": "mystery"
+  }
+  {
+    "id": 37,
+    "title": "Dramatic Exit",
+    "description": "Leave a place today like the camera is following you for the season finale.",
+    "difficulty": "easy",
+    "xp": 8,
+    "category": "chaotic"
+  },
+  {
+    "id": 38,
+    "title": "Suspicious Beverage Arc",
+    "description": "Order a drink entirely because of the name, not the ingredients.",
+    "difficulty": "easy",
+    "xp": 10,
+    "category": "chaotic"
+  },
+  {
+    "id": 39,
+    "title": "NPC Dialogue",
+    "description": "Respond to one minor inconvenience with a cryptic one liner.",
+    "difficulty": "easy",
+    "xp": 12,
+    "category": "chaotic"
+  },
+  {
+    "id": 40,
+    "title": "Tiny Villain Era",
+    "description": "Cause one harmless inconvenience to your future self for comedic effect.",
+    "difficulty": "medium",
+    "xp": 15,
+    "category": "chaotic"
+  },
+  {
+    "id": 41,
+    "title": "The Prophecy",
+    "description": "Write a fake prophecy in your notes app and reread it tonight.",
+    "difficulty": "easy",
+    "xp": 9,
+    "category": "mystery"
+  },
+  {
+    "id": 42,
+    "title": "Medieval Peasant Run",
+    "description": "Carry bread home like you survived a difficult winter.",
+    "difficulty": "easy",
+    "xp": 10,
+    "category": "creative"
+  },
+  {
+    "id": 43,
+    "title": "Emotionally Attached to a Random Object",
+    "description": "Choose one random object today and defend it passionately.",
+    "difficulty": "easy",
+    "xp": 8,
+    "category": "chaotic"
+  },
+  {
+    "id": 44,
+    "title": "Boss Battle Preparation",
+    "description": "Before doing something mildly annoying, prepare like it's a final boss fight.",
+    "difficulty": "easy",
+    "xp": 12,
+    "category": "chaotic"
+  },
+  {
+    "id": 45,
+    "title": "Conspiracy Investigator",
+    "description": "Act like ordinary events are connected by a larger mysterious plot.",
+    "difficulty": "medium",
+    "xp": 18,
+    "category": "mystery"
+  },
+  {
+    "id": 46,
+    "title": "Fake Side Character",
+    "description": "Spend 10 minutes acting like you're secretly important to the plot.",
+    "difficulty": "easy",
+    "xp": 10,
+    "category": "creative"
+  },
+  {
+    "id": 47,
+    "title": "The Ancient Ritual",
+    "description": "Prepare instant noodles with absurd ceremonial seriousness.",
+    "difficulty": "easy",
+    "xp": 9,
+    "category": "chaotic"
+  },
+  {
+    "id": 48,
+    "title": "Accidental Time Traveler",
+    "description": "Use extremely outdated slang for one conversation.",
+    "difficulty": "medium",
+    "xp": 15,
+    "category": "social"
+  },
+  {
+    "id": 49,
+    "title": "Cursed Grocery Run",
+    "description": "Buy the most bizarre combination of items possible without explaining yourself.",
+    "difficulty": "medium",
+    "xp": 20,
+    "category": "chaotic"
+  },
+  {
+    "id": 50,
+    "title": "Tiny Wizard Behavior",
+    "description": "Narrate one simple task internally like casting a magical spell.",
+    "difficulty": "easy",
+    "xp": 7,
+    "category": "creative"
+  },
+  {
+    "id": 51,
+    "title": "Quest Item Acquired",
+    "description": "Pick up a completely ordinary object and treat it like a legendary artifact.",
+    "difficulty": "easy",
+    "xp": 8,
+    "category": "chaotic"
+  },
+  {
+    "id": 52,
+    "title": "The Bit Commitment",
+    "description": "Commit way too hard to a harmless joke today.",
+    "difficulty": "hard",
+    "xp": 25,
+    "category": "social"
+  },
+  {
+    "id": 53,
+    "title": "Mildly Threatening Fortune",
+    "description": "Write yourself a fortune cookie message with ominous energy.",
+    "difficulty": "easy",
+    "xp": 10,
+    "category": "mystery"
+  },
+  {
+    "id": 54,
+    "title": "Dramatic Window Stare",
+    "description": "Spend 3 minutes staring out a window like you have unresolved lore.",
+    "difficulty": "easy",
+    "xp": 6,
+    "category": "cozy"
+  },
+  {
+    "id": 55,
+    "title": "Elite Side Character Fit Check",
+    "description": "Wear one outfit detail purely because it feels narratively important.",
+    "difficulty": "easy",
+    "xp": 9,
+    "category": "creative"
+  },
+  {
+    "id": 56,
+    "title": "Forbidden Knowledge",
+    "description": "Learn one completely useless but strangely fascinating fact today.",
+    "difficulty": "easy",
+    "xp": 11,
+    "category": "mystery"
+  }
+]
