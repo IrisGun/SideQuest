@@ -140,7 +140,7 @@ SideQuest/
 
 ### Environment Variables
 
-Create `.env` in backend directory (copy from `.env.example`):
+Create `.env` in backend directory:
 
 ```env
 # Flask stuff
