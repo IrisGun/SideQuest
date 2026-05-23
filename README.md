@@ -24,53 +24,48 @@ Let's sprinkle some random "side quest" every day to break routines and add spic
 
 ---
 
-## Quick Start (Pick Your Style)
 
-### Option 1: Super Fast (Recommended)
+## Quick Start
 
-**macOS/Linux:**
+### Requirements
+
+- Python 3.10+
+- Node.js 18+
+- `uv`
+
+Install uv:
+
 ```bash
-chmod +x setup.sh
-./setup.sh
+pip install uv
 ```
+---
 
-**Windows:**
-```bash
-setup.bat
-```
+### Backend
 
-Then run in two terminals:
-```bash
-# Terminal 1
-cd backend && source venv/bin/activate && python app.py
-
-# Terminal 2
-cd frontend && npm run dev
-```
-
-### Option 2: Manual Setup
-
-**Backend:**
 ```bash
 cd backend
-python3 -m venv venv
-source venv/bin/activate        # Windows: venv\Scripts\activate  (respectfully)
-uv install -r requirements.txt
-python app.py
+
+uv sync
+
+uv run app.py
 ```
 
-If you already have the env, just activate it:
-```bash
-cd backend
-source venv/bin/activate
-python app.py
-```
+---
 
-**Frontend:**
+### Frontend
+
 ```bash
 cd frontend
+
 npm install
+
 npm run dev
+```
+
+### Docker (if you fancy)
+
+```bash
+docker-compose up
 ```
 
 ### Option 3: Docker (if you fancy)
@@ -113,9 +108,10 @@ SideQuest/
 │   ├── models.py               # Database stuff
 │   ├── notifications.py        # Telegram/Email
 │   ├── scheduler.py            # Daily quest sender
-│   ├── quests.json             # 12 default quests (again, gimme more ideas)
-│   ├── requirements.txt         # Python deps
-│   ├── .env.example             # Config template
+│   ├── quests.json             # Default quests (again, gimme more ideas)
+│   ├── .env                    # Env config
+│   ├── uv.lock                 # Locked dependencies
+│   ├── pyproject.toml          # Python project config
 │   └── Dockerfile              # Docker config
 ├── frontend/
 │   ├── src/App.jsx             # Main React app
@@ -123,12 +119,7 @@ SideQuest/
 │   ├── package.json            # Node deps
 │   ├── vite.config.js          # Build config
 │   └── Dockerfile              # Docker config
-├── documents/                   # Detailed guides (not tracked)
-│   ├── INSTALLATION.md         # Full setup guide
-│   ├── API_DOCUMENTATION.md    # Complete API reference
-│   └── CONTRIBUTING.md         # How to contribute
 ├── docker-compose.yml          # Docker setup
-├── setup.sh & setup.bat         # Auto setup scripts
 └── README.md                   # This file ✨
 ```
 
@@ -292,13 +283,13 @@ Want to add quests, fix bugs, or have ideas? **Please do!**
 ## Future Stuff We (I) Might (not) Add
 
 - [ ] User authentication (login/password)
-- [ ] Weekly boss quests (final bosses!)
+- [ ] Weekly boss quests (weekly-final bosses!)
 - [ ] Friend leaderboards (but you need to have some first)
 - [ ] Weather-aware quests ("it's raining, go jump in a puddle")
 - [ ] Mobile app (React Native) (in a galaxy far, far away...)
 - [ ] Social sharing (as an introvert, I'm nervous about this one)
 - [ ] Achievement system (badges!)
-- [ ] Habit tracking integration
+- [ ] Habit tracking integration (too serious tho)
 - [ ] Custom quest categories
 
 ---
